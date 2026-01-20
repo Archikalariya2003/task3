@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flexbox Layout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar - Horizontal layout using Flexbox -->
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to My Portfolio</h1>
+            <p>A responsive layout built with Flexbox</p>
+            <button class="cta-button">Get Started</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>I'm a web developer passionate about creating responsive and user-friendly websites. This layout demonstrates the power of Flexbox for building modern, adaptive designs.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Projects</p>
+                </div>
+                <div class="stat">
+                    <h3>30+</h3>
+                    <p>Clients</p>
+                </div>
+                <div class="stat">
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section - Skill list using Flexbox -->
+    <section class="skills" id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <ul class="skill-list">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>React</li>
+                    <li>Flexbox</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Backend</h3>
+                <ul class="skill-list">
+                    <li>Node.js</li>
+                    <li>Python</li>
+                    <li>MongoDB</li>
+                    <li>PostgreSQL</li>
+                    <li>API Design</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Tools</h3>
+                <ul class="skill-list">
+                    <li>Git</li>
+                    <li>VS Code</li>
+                    <li>Docker</li>
+                    <li>DevTools</li>
+                    <li>Figma</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section - Content cards using Flexbox -->
+    <section class="projects" id="projects">
+        <h2>Featured Projects</h2>
+        <div class="projects-container">
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <div class="card-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <div class="card-content">
+                    <h3>E-Commerce Platform</h3>
+                    <p>A fully responsive e-commerce site with product filtering and checkout functionality built with React and Node.js.</p>
+                    <div class="card-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Flexbox</span>
+                    </div>
+                    <a href="#" class="card-link">View Project →</a>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card">
+                <div class="card-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                <div class="card-content">
+                    <h3>Task Management App</h3>
+                    <p>A collaborative task management tool with real-time updates, user authentication, and team collaboration features.</p>
+                    <div class="card-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                    <a href="#" class="card-link">View Project →</a>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card">
+                <div class="card-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                <div class="card-content">
+                    <h3>Weather Dashboard</h3>
+                    <p>A weather application fetching real-time data with a clean, responsive interface and mobile-first design approach.</p>
+                    <div class="card-tags">
+                        <span class="tag">API</span>
+                        <span class="tag">CSS Grid</span>
+                        <span class="tag">Mobile</span>
+                    </div>
+                    <a href="#" class="card-link">View Project →</a>
+                </div>
+            </div>
+
+            <!-- Project Card 4 -->
+            <div class="project-card">
+                <div class="card-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                <div class="card-content">
+                    <h3>Portfolio Website</h3>
+                    <p>A modern portfolio site showcasing responsive design techniques and best practices for web development.</p>
+                    <div class="card-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">Flexbox</span>
+                    </div>
+                    <a href="#" class="card-link">View Project →</a>
+                </div>
+            </div>
+
+            <!-- Project Card 5 -->
+            <div class="project-card">
+                <div class="card-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                <div class="card-content">
+                    <h3>Social Media Analytics</h3>
+                    <p>An analytics dashboard displaying social media metrics with interactive charts and responsive data visualization.</p>
+                    <div class="card-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Charts</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                    <a href="#" class="card-link">View Project →</a>
+                </div>
+            </div>
+
+            <!-- Project Card 6 -->
+            <div class="project-card">
+                <div class="card-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                <div class="card-content">
+                    <h3>Blog Platform</h3>
+                    <p>A blogging platform with markdown support, comment system, and a responsive layout that works on all devices.</p>
+                    <div class="card-tags">
+                        <span class="tag">CMS</span>
+                        <span class="tag">Markdown</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                    <a href="#" class="card-link">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <p>Web developer specializing in responsive design and modern web technologies.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: hello@portfolio.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MyPortfolio. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,698 @@
+/* ============================================
+   RESPONSIVE FLEXBOX LAYOUT - STYLES
+   ============================================ */
+
+/* Root Variables for consistent theming */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --text-dark: #333;
+    --text-light: #666;
+    --bg-light: #f8f9fa;
+    --bg-white: #ffffff;
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 3rem;
+    --spacing-xl: 4rem;
+    --transition: all 0.3s ease;
+}
+
+/* ============================================
+   RESET & GENERAL STYLES
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-white);
+    line-height: 1.6;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-md);
+    text-align: center;
+    color: var(--text-dark);
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+/* ============================================
+   NAVIGATION BAR - HORIZONTAL FLEXBOX LAYOUT
+   ============================================ */
+
+.navbar {
+    /* display: flex creates a flex container
+       This allows child elements to be laid out in a row */
+    display: flex;
+    
+    /* justify-content: space-between distributes items with space between them
+       logo on left, nav-links on right */
+    justify-content: space-between;
+    
+    /* align-items: center vertically centers all items in the navbar
+       Ensures logo and links are aligned vertically */
+    align-items: center;
+    
+    /* padding adds internal spacing */
+    padding: var(--spacing-sm) var(--spacing-lg);
+    
+    /* background styling */
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    /* font properties for branding */
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    /* display: flex creates a flex container for navigation items
+       Default direction is row, which creates horizontal navigation */
+    display: flex;
+    
+    /* gap: creates space between flex items without using margin */
+    gap: var(--spacing-md);
+    
+    /* list-style: none removes default list bullets */
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    font-weight: 500;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: 4px;
+    transition: var(--transition);
+}
+
+.nav-links li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* ============================================
+   HERO SECTION - CENTERED FLEXBOX LAYOUT
+   ============================================ */
+
+.hero {
+    /* display: flex enables flexbox layout */
+    display: flex;
+    
+    /* justify-content: center centers content horizontally */
+    justify-content: center;
+    
+    /* align-items: center centers content vertically */
+    align-items: center;
+    
+    /* min-height: 100vh ensures the section takes full viewport height */
+    min-height: 100vh;
+    
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-align: center;
+    padding: var(--spacing-xl);
+}
+
+.hero-content {
+    /* max-width limits the content width for better readability */
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+    animation: fadeInDown 0.8s ease;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: var(--spacing-lg);
+    animation: fadeInUp 0.8s ease 0.2s backwards;
+}
+
+.cta-button {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    background-color: white;
+    color: var(--primary-color);
+    cursor: pointer;
+    font-weight: bold;
+    transition: var(--transition);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   ABOUT SECTION - ROW FLEXBOX LAYOUT
+   ============================================ */
+
+.about {
+    padding: var(--spacing-xl);
+    background-color: var(--bg-light);
+}
+
+.about-container {
+    /* display: flex creates a flex container for about content
+       Default flex-direction is row (horizontal layout) */
+    display: flex;
+    
+    /* gap: spaces out the flex items */
+    gap: var(--spacing-lg);
+    
+    /* align-items: center centers items vertically */
+    align-items: center;
+    
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-text {
+    /* flex: 1 makes this item take equal space */
+    flex: 1;
+    font-size: 1.1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+.about-stats {
+    /* display: flex creates a flex container for stats
+       flex-direction defaults to row */
+    display: flex;
+    
+    /* gap: creates space between stat items */
+    gap: var(--spacing-lg);
+    
+    /* flex: 1 makes this container take equal width as about-text */
+    flex: 1;
+    
+    /* justify-content: space-around distributes items with space around them */
+    justify-content: space-around;
+}
+
+.stat {
+    text-align: center;
+    padding: var(--spacing-md);
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat h3 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: var(--spacing-xs);
+}
+
+/* ============================================
+   SKILLS SECTION - FLEX WRAP FOR COLUMNS
+   ============================================ */
+
+.skills {
+    padding: var(--spacing-xl);
+    background-color: var(--bg-white);
+}
+
+.skills-container {
+    /* display: flex creates a flex container */
+    display: flex;
+    
+    /* flex-wrap: wrap allows items to wrap to next line
+       Without flex-wrap, items would shrink to fit */
+    flex-wrap: wrap;
+    
+    /* gap: creates space between items both horizontally and vertically */
+    gap: var(--spacing-lg);
+    
+    /* justify-content: center centers the flex items horizontally */
+    justify-content: center;
+    
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skill-category {
+    /* flex: 0 1 300px sets:
+       - flex-grow: 0 (don't grow)
+       - flex-shrink: 1 (can shrink if needed)
+       - flex-basis: 300px (base width is 300px)
+       This creates columns that wrap on smaller screens */
+    flex: 0 1 300px;
+    
+    background-color: var(--bg-light);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+}
+
+.skill-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.skill-category h3 {
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: var(--spacing-sm);
+}
+
+.skill-list {
+    /* display: flex creates a flex container for skills
+       flex-direction defaults to row */
+    display: flex;
+    
+    /* flex-wrap: wrap allows items to wrap to next line */
+    flex-wrap: wrap;
+    
+    /* gap: creates space between skill items */
+    gap: var(--spacing-xs);
+    
+    list-style: none;
+}
+
+.skill-list li {
+    /* flex: 0 0 auto prevents shrinking or growing
+       Each item keeps its natural width */
+    flex: 0 0 auto;
+    
+    background-color: white;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: 20px;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.skill-list li:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* ============================================
+   PROJECTS SECTION - CARD GRID WITH FLEXBOX
+   ============================================ */
+
+.projects {
+    padding: var(--spacing-xl);
+    background-color: var(--bg-light);
+}
+
+.projects-container {
+    /* display: flex creates a flex container */
+    display: flex;
+    
+    /* flex-wrap: wrap allows cards to wrap to next line
+       Essential for responsive behavior */
+    flex-wrap: wrap;
+    
+    /* gap: creates space between cards both horizontally and vertically */
+    gap: var(--spacing-lg);
+    
+    /* justify-content: center centers the flex items horizontally */
+    justify-content: center;
+    
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.project-card {
+    /* flex: 0 1 350px sets:
+       - flex-grow: 0 (don't grow beyond flex-basis)
+       - flex-shrink: 1 (can shrink if needed)
+       - flex-basis: 350px (base width is 350px)
+       This creates uniform card sizes that adapt to screen */
+    flex: 0 1 350px;
+    
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {
+    /* min-height ensures consistent image height */
+    min-height: 200px;
+    width: 100%;
+}
+
+.card-content {
+    /* display: flex creates a flex container for card content
+       flex-direction: column stacks content vertically */
+    display: flex;
+    
+    flex-direction: column;
+    
+    /* flex: 1 makes this section grow to fill available space */
+    flex: 1;
+    
+    padding: var(--spacing-md);
+}
+
+.card-content h3 {
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-sm);
+}
+
+.card-content p {
+    color: var(--text-light);
+    margin-bottom: var(--spacing-md);
+    flex: 1;
+}
+
+.card-tags {
+    /* display: flex creates a flex container for tags */
+    display: flex;
+    
+    /* flex-wrap: wrap allows tags to wrap if needed */
+    flex-wrap: wrap;
+    
+    /* gap: creates space between tag items */
+    gap: var(--spacing-xs);
+    
+    margin-bottom: var(--spacing-md);
+}
+
+.tag {
+    background-color: var(--bg-light);
+    color: var(--primary-color);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid var(--primary-color);
+}
+
+.card-link {
+    color: var(--primary-color);
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+.card-link:hover {
+    color: var(--secondary-color);
+    transform: translateX(5px);
+}
+
+/* ============================================
+   FOOTER - FLEXBOX LAYOUT
+   ============================================ */
+
+.footer {
+    background: linear-gradient(135deg, var(--text-dark), var(--text-light));
+    color: white;
+    padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+.footer-content {
+    /* display: flex creates a flex container
+       flex-direction defaults to row */
+    display: flex;
+    
+    /* flex-wrap: wrap allows sections to wrap on smaller screens */
+    flex-wrap: wrap;
+    
+    /* gap: creates space between footer sections */
+    gap: var(--spacing-lg);
+    
+    /* justify-content: space-around distributes sections evenly */
+    justify-content: space-around;
+    
+    max-width: 1200px;
+    margin: 0 auto var(--spacing-lg);
+}
+
+.footer-section {
+    /* flex: 1 1 200px sets:
+       - flex-grow: 1 (grows to fill space)
+       - flex-shrink: 1 (can shrink if needed)
+       - flex-basis: 200px (base width is 200px)
+       Creates flexible sections that respond to screen size */
+    flex: 1 1 200px;
+}
+
+.footer-section h4 {
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.1rem;
+}
+
+.footer-section ul {
+    /* display: flex creates a flex container for list items
+       flex-direction: column stacks items vertically */
+    display: flex;
+    
+    flex-direction: column;
+    
+    list-style: none;
+    gap: var(--spacing-xs);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: var(--spacing-lg);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   ============================================ */
+
+/* Tablet Screens (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Navigation adjustments */
+    .navbar {
+        flex-direction: column;
+        gap: var(--spacing-md);
+        padding: var(--spacing-sm);
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--spacing-sm);
+    }
+
+    /* Hero adjustments */
+    .hero {
+        min-height: 60vh;
+        padding: var(--spacing-lg);
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    /* About section adjustments */
+    .about-container {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .about-stats {
+        flex-direction: column;
+    }
+
+    /* Skills adjustments */
+    .skill-category {
+        flex: 0 1 280px;
+    }
+
+    /* Projects adjustments */
+    .project-card {
+        flex: 0 1 100%;
+        max-width: 400px;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile Screens (max-width: 480px) */
+@media (max-width: 480px) {
+    /* Navigation adjustments */
+    .navbar {
+        padding: var(--spacing-sm);
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .nav-links {
+        gap: var(--spacing-xs);
+    }
+
+    .nav-links li a {
+        padding: var(--spacing-xs) 6px;
+        font-size: 0.9rem;
+    }
+
+    /* Hero adjustments */
+    .hero {
+        min-height: 50vh;
+        padding: var(--spacing-md);
+    }
+
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .cta-button {
+        padding: var(--spacing-xs) var(--spacing-md);
+        font-size: 1rem;
+    }
+
+    /* Section adjustments */
+    .about,
+    .skills,
+    .projects {
+        padding: var(--spacing-md);
+    }
+
+    h2 {
+        font-size: 1.5rem;
+        margin-bottom: var(--spacing-md);
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    /* Skills adjustments */
+    .skill-category {
+        flex: 0 1 100%;
+    }
+
+    .skills-container {
+        gap: var(--spacing-md);
+    }
+
+    /* Projects adjustments */
+    .projects-container {
+        gap: var(--spacing-md);
+    }
+
+    .project-card {
+        flex: 0 1 100%;
+        max-width: 100%;
+    }
+
+    /* Footer adjustments */
+    .footer-content {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .footer-section {
+        flex: 0 1 auto;
+        text-align: center;
+    }
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-lg);
+}
+
+/* Flexbox alignment utilities */
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
